@@ -1,0 +1,20 @@
+﻿{
+    "appName":  "Davka Converter",
+    "appNameHebrew":  "ממיר דוקא לוורד",
+    "tagline":  "Native DavkaWriter (.dwd / .dbk) to Microsoft Word (.docx) Converter",
+    "taglineHebrew":  "ממיר מסמכי דוקא למסמכי מיקרוסופט וורד בעברית מלאה",
+    "version":  "1.2.2",
+    "installerFilename":  "DavkaConverterSetup.exe",
+    "installerDownloadUrl":  "https://github.com/aharonhakohen/davka-converter-releases/releases/download/v1.2.2/DavkaConverterSetup.exe",
+    "installerSha256":  "4e3cd8fb7047aede237c52652e4f6c54595de05e9e9b90603e96b504347cf474",
+    "releaseDate":  "2026-11-30",
+    "releaseTitle":  "v1.2.2 — Half-Page Booklet Layout, Accurate .CMP Image Scaling, RTL Alignment, Table Borders & Cell Merges",
+    "description":  "Davka Converter v1.2.2 delivers major Microsoft Word layout and fidelity fixes for Hebrew worksheets, Teitch sheets, and illustrated Haggadah booklets: custom half-page booklet page sizes (such as 5.5\" × 8.5\") now preserve exact dimensions, embedded LEADTOOLS .CMP illustrations scale accurately using their original header DPI without overlapping caption boxes, Hebrew right-to-left paragraph alignment matches DavkaWriter visually, tables respect real per-cell border widths/colors and horizontal cell merges, page numbers stay clear of page borders, and the online web app displays clean placeholder boxes with a bilingual notice whenever a file contains legacy .CMP clipart.",
+    "features":  [
+                     "Custom & Half-Page Booklet Page Sizes: Preserves DavkaWriter's custom page dimensions (such as 5.5\" × 8.5\" folded Haggadah pages) instead of defaulting to full 11\" × 8.5\" landscape sheets.",
+                     "Accurate .CMP Clipart Scaling & Clean Online Placeholders: Reads the original DPI from embedded LEADTOOLS .CMP headers so decoded illustrations size accurately on Windows without overlapping text boxes, and places a clean positioned notice box (plus a bilingual web banner) when converting .CMP files on Linux servers without LEADTOOLS.",
+                     "Fixed Hebrew RTL Alignment in Microsoft Word: Correctly maps DavkaWriter visual left/right alignment for right-to-left paragraphs so Hebrew and English columns align face-to-face and pasuk headers sit flush right.",
+                     "True Table Borders, Invisible Dividers & Horizontal Cell Merges: Renders actual per-cell Davka border colors and widths (hiding invisible white vertical dividers) and decodes merged table cells cleanly without extra blank lines.",
+                     "Clean Footer Clearance Inside Page Borders: Automatically keeps page numbers inside bottom page borders so footers never collide with decorative frames."
+                 ]
+}
