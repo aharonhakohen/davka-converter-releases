@@ -1,20 +1,20 @@
 {
-    "appName":  "Davka Converter",
-    "appNameHebrew":  "ממיר דוקא לוורד",
-    "tagline":  "Native DavkaWriter (.dwd / .dbk) to Microsoft Word (.docx) Converter",
-    "taglineHebrew":  "ממיר מסמכי דוקא למסמכי מיקרוסופט וורד בעברית מלאה",
-    "version":  "1.2.2",
-    "installerFilename":  "DavkaConverterSetup.exe",
-    "installerDownloadUrl":  "https://github.com/aharonhakohen/davka-converter-releases/releases/download/v1.2.2/DavkaConverterSetup.exe",
-    "installerSha256":  "4e3cd8fb7047aede237c52652e4f6c54595de05e9e9b90603e96b504347cf474",
-    "releaseDate":  "2026-11-30",
-    "releaseTitle":  "v1.2.2 — Half-Page Booklet Layout, Accurate .CMP Image Scaling, RTL Alignment, Table Borders & Cell Merges",
-    "description":  "Davka Converter v1.2.2 delivers major Microsoft Word layout and fidelity fixes for Hebrew worksheets, Teitch sheets, and illustrated Haggadah booklets: custom half-page booklet page sizes (such as 5.5\" × 8.5\") now preserve exact dimensions, embedded LEADTOOLS .CMP illustrations scale accurately using their original header DPI without overlapping caption boxes, Hebrew right-to-left paragraph alignment matches DavkaWriter visually, tables respect real per-cell border widths/colors and horizontal cell merges, page numbers stay clear of page borders, and the online web app displays clean placeholder boxes with a bilingual notice whenever a file contains legacy .CMP clipart.",
-    "features":  [
-                     "Custom & Half-Page Booklet Page Sizes: Preserves DavkaWriter's custom page dimensions (such as 5.5\" × 8.5\" folded Haggadah pages) instead of defaulting to full 11\" × 8.5\" landscape sheets.",
-                     "Accurate .CMP Clipart Scaling & Clean Online Placeholders: Reads the original DPI from embedded LEADTOOLS .CMP headers so decoded illustrations size accurately on Windows without overlapping text boxes, and places a clean positioned notice box (plus a bilingual web banner) when converting .CMP files on Linux servers without LEADTOOLS.",
-                     "Fixed Hebrew RTL Alignment in Microsoft Word: Correctly maps DavkaWriter visual left/right alignment for right-to-left paragraphs so Hebrew and English columns align face-to-face and pasuk headers sit flush right.",
-                     "True Table Borders, Invisible Dividers & Horizontal Cell Merges: Renders actual per-cell Davka border colors and widths (hiding invisible white vertical dividers) and decodes merged table cells cleanly without extra blank lines.",
-                     "Clean Footer Clearance Inside Page Borders: Automatically keeps page numbers inside bottom page borders so footers never collide with decorative frames."
-                 ]
+  "appName": "Davka Converter",
+  "appNameHebrew": "ממיר דוקא לוורד",
+  "tagline": "Native DavkaWriter (.dwd / .dbk) to Microsoft Word (.docx) Converter",
+  "taglineHebrew": "ממיר מסמכי דוקא למסמכי מיקרוסופט וורד בעברית מלאה",
+  "version": "1.3.0",
+  "installerFilename": "DavkaConverterSetup.exe",
+  "installerDownloadUrl": "https://github.com/aharonhakohen/davka-converter-releases/releases/download/v1.3.0/DavkaConverterSetup.exe",
+  "installerSha256": "8df380fa42e5a6922f449bc63ed092c20aa9d883f5790cb1356b53deffa65271",
+  "releaseDate": "2026-12-01",
+  "releaseTitle": "v1.3.0 — All 54 Built-in Davka Page Borders, Artistic Shape Borders, Accurate Line Borders, Numbered/Bulleted Lists & WMF/EMF Clipart",
+  "description": "Davka Converter v1.3.0 brings full Microsoft Word fidelity for DavkaWriter decorative page borders and automatic lists across both the online web app and the offline Windows desktop app. All 54 built-in Davka graphic page borders (such as Menorah 1, Sukkos 1, From Rebbe, Torah 1, Purim, Shavuos, and classroom themes) are now bundled directly and placed seamlessly behind editable Word text with zero tile seams, Davka artistic geometric shape borders render with crisp anti-aliased geometry, simple line borders preserve true colors, side selections, and drop shadows, embedded WMF/EMF clipart converts cleanly to PNG, and DavkaWriter numbered and bulleted lists (including Hebrew Alef-Bet and RTL lists) convert into real editable Word lists.",
+  "features": [
+    "All 54 Built-in Davka Graphic Page Borders (Online & Offline): Bundles all 54 DavkaWriter built-in holiday, Torah, and classroom graphic page borders at crisp 300-DPI quality with exact Davka tile placement, zero seams, and transparent centers placed behind text so your Word document stays fully editable. On Windows, custom borders installed in DavkaWriter's Borders or UserBorders folders are also loaded automatically.",
+    "Artistic Geometric Shape Borders: Full procedural rendering for all 16 Davka artistic shape border styles (circles, squares, bricks, diamonds, triangles, hexagons, octagons, stars, and mixed patterns), including outer/inner framing lines, color gradients, and partial side selections.",
+    "Accurate Simple Line Borders: Fixes Davka simple page borders in Word so primary line colors, top/bottom/left/right side visibility, all 24 line styles, drop shadows, and first-page-only rules appear accurately instead of plain black rectangles.",
+    "Native Microsoft Word Numbered & Bulleted Lists: Converts DavkaWriter automatic numbered lists (1., 2., 3., letters, Roman numerals, and Hebrew Alef-Bet) and bulleted lists into true Word lists with matching fonts, delimiters, RTL/LTR hanging indents, and list restarts.",
+    "Embedded WMF & EMF Clipart Support: Rasterizes embedded Windows Metafile (.WMF / .EMF) clipart graphics cleanly into high-DPI PNGs so they appear properly in Word instead of falling back to placeholders."
+  ]
 }
