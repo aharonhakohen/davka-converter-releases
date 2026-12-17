@@ -1,20 +1,20 @@
-{
+﻿{
   "appName": "Davka Converter",
   "appNameHebrew": "ממיר דוקא לוורד",
   "tagline": "Native DavkaWriter (.dwd / .dbk) to Microsoft Word (.docx) Converter",
   "taglineHebrew": "ממיר מסמכי דוקא למסמכי מיקרוסופט וורד בעברית מלאה",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "installerFilename": "DavkaConverterSetup.exe",
-  "installerDownloadUrl": "https://github.com/aharonhakohen/davka-converter-releases/releases/download/v1.3.0/DavkaConverterSetup.exe",
-  "installerSha256": "8df380fa42e5a6922f449bc63ed092c20aa9d883f5790cb1356b53deffa65271",
-  "releaseDate": "2026-12-01",
-  "releaseTitle": "v1.3.0 — All 54 Built-in Davka Page Borders, Artistic Shape Borders, Accurate Line Borders, Numbered/Bulleted Lists & WMF/EMF Clipart",
-  "description": "Davka Converter v1.3.0 brings full Microsoft Word fidelity for DavkaWriter decorative page borders and automatic lists across both the online web app and the offline Windows desktop app. All 54 built-in Davka graphic page borders (such as Menorah 1, Sukkos 1, From Rebbe, Torah 1, Purim, Shavuos, and classroom themes) are now bundled directly and placed seamlessly behind editable Word text with zero tile seams, Davka artistic geometric shape borders render with crisp anti-aliased geometry, simple line borders preserve true colors, side selections, and drop shadows, embedded WMF/EMF clipart converts cleanly to PNG, and DavkaWriter numbered and bulleted lists (including Hebrew Alef-Bet and RTL lists) convert into real editable Word lists.",
+  "installerDownloadUrl": "https://github.com/aharonhakohen/davka-converter-releases/releases/download/v1.3.1/DavkaConverterSetup.exe",
+  "installerSha256": "4c6407be7c40dbfc53e4135fbdd131daf7fe70d363e5e1cedc0b969b3cbf4544",
+  "releaseDate": "2026-12-17",
+  "releaseTitle": "v1.3.1 — Clickable Web Links, Even-Page Headers/Footers, Extra Floating Layers, Non-Blocking GUI & Full Bilingual RTL Web Hub",
+  "description": "Davka Converter v1.3.1 improves conversion fidelity across both the Windows desktop app and the Torah Document Tools online hub. Clickable URLs and mailto links in DavkaWriter files become live hyperlinks in Word, facing even-page headers and footers are preserved alongside odd pages, extra document floating layers are exported reliably, footnotes stay properly numbered even with empty spacer footnotes, English WordArt keeps left-to-right text order, batch exports to a custom folder no longer overwrite files sharing the same name, the Windows queue inspects files smoothly in the background without freezing, and the online hub adds full Hebrew RTL layout and seamless dark/light/language syncing with Ohr HaKsav.",
   "features": [
-    "All 54 Built-in Davka Graphic Page Borders (Online & Offline): Bundles all 54 DavkaWriter built-in holiday, Torah, and classroom graphic page borders at crisp 300-DPI quality with exact Davka tile placement, zero seams, and transparent centers placed behind text so your Word document stays fully editable. On Windows, custom borders installed in DavkaWriter's Borders or UserBorders folders are also loaded automatically.",
-    "Artistic Geometric Shape Borders: Full procedural rendering for all 16 Davka artistic shape border styles (circles, squares, bricks, diamonds, triangles, hexagons, octagons, stars, and mixed patterns), including outer/inner framing lines, color gradients, and partial side selections.",
-    "Accurate Simple Line Borders: Fixes Davka simple page borders in Word so primary line colors, top/bottom/left/right side visibility, all 24 line styles, drop shadows, and first-page-only rules appear accurately instead of plain black rectangles.",
-    "Native Microsoft Word Numbered & Bulleted Lists: Converts DavkaWriter automatic numbered lists (1., 2., 3., letters, Roman numerals, and Hebrew Alef-Bet) and bulleted lists into true Word lists with matching fonts, delimiters, RTL/LTR hanging indents, and list restarts.",
-    "Embedded WMF & EMF Clipart Support: Rasterizes embedded Windows Metafile (.WMF / .EMF) clipart graphics cleanly into high-DPI PNGs so they appear properly in Word instead of falling back to placeholders."
+    "Clickable Hyperlinks & Facing Even-Page Headers/Footers: DavkaWriter web links (http/https/mailto) become real clickable Word hyperlinks, facing even-page headers/footers export alongside odd pages, and accidental footnote markers inside headers/footers export safely without invalid Word XML.",
+    "Accurate Extra Floating Layers, WordArt & Footnote Alignment: Objects stored in extended document layers are automatically included in Word output, English/Latin WordArt text keeps proper left-to-right punctuation and spacing, and empty middle footnotes no longer shift subsequent footnote numbers out of order.",
+    "Collision-Free Windows Batch Conversion & Smooth Preview: Selecting multiple folders or same-named files into one output folder now preserves folder structure or automatically renames duplicates instead of overwriting them, file inspection runs asynchronously so large queues stay responsive, and table rows appear cleanly with Hebrew right-to-left preview alignment.",
+    "Bilingual RTL Torah Document Tools Hub & Cross-App Sync: Switching to Hebrew on the website now flips layout direction right-to-left, syncs language and light/dark theme cleanly with Ohr HaKsav Online, lets you add more files to an active batch, and displays clear version badges and offline download buttons for both apps.",
+    "Stronger Server Reliability & Safer Windows Upgrades: Adds automatic upload batch limits, download cache memory bounds, background conversion worker throttling, security headers, and automatic closing of running DavkaConverter windows during setup upgrades."
   ]
 }
