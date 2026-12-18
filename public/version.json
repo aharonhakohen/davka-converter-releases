@@ -1,20 +1,20 @@
-﻿{
+{
   "appName": "Davka Converter",
   "appNameHebrew": "ממיר דוקא לוורד",
   "tagline": "Native DavkaWriter (.dwd / .dbk) to Microsoft Word (.docx) Converter",
   "taglineHebrew": "ממיר מסמכי דוקא למסמכי מיקרוסופט וורד בעברית מלאה",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "installerFilename": "DavkaConverterSetup.exe",
-  "installerDownloadUrl": "https://github.com/aharonhakohen/davka-converter-releases/releases/download/v1.3.2/DavkaConverterSetup.exe",
-  "installerSha256": "1d57ef322ecad83ab82cbdef6cb73321912bc02b44d20ca4f7c9adda39a4b5d7",
+  "installerDownloadUrl": "https://github.com/aharonhakohen/davka-converter-releases/releases/download/v1.3.3/DavkaConverterSetup.exe",
+  "installerSha256": "1280d74c4bbc38934d19f5feb36a3fc3c423e4810468f6f7fe6db336287b82b4",
   "releaseDate": "2026-12-18",
-  "releaseTitle": "v1.3.2 — Online WMF/EMF & Legacy Clipart Rendering, Faster Batch .CMP Decoding, Persistent DLL Path & Security Hardening",
-  "description": "Davka Converter v1.3.2 brings full Windows Metafile (.WMF and .EMF) clipart conversion to the online web converter, adds support for additional legacy image formats (WEBP, ICO, PSD, PCX, TGA, WPG, EPS, PICT, SVG) and CMYK/multi-page image normalization across both web and desktop, makes Windows .CMP decoding much faster with a reusable batch worker, remembers your selected DavkaWriter DLL folder between restarts, adds optional private remote .CMP decoding support for Cloud Run, and hardens web and parser security against untrusted uploads.",
+  "releaseTitle": "v1.3.3 — Guttman Adii Fallback Font Embedding, Online WMF/EMF Clipart, Faster .CMP Decoding & Security Hardening",
+  "description": "Davka Converter v1.3.3 adds reliable fallback font embedding for Guttman Adii and other unbundled Guttman Hebrew fonts (preserving the original font name while pairing an embedded visual equivalent in Word so documents still look crisp on computers that lack legacy fonts), building on v1.3.2's online .WMF/.EMF clipart rendering, expanded image format support, faster batch Windows .CMP decoding with persistent DLL folder memory, and parser/web security hardening.",
   "features": [
-    "Full Online .WMF & .EMF Picture Conversion: The online converter now renders embedded Windows Metafiles (.WMF and .EMF) directly into crisp PNG images (with a native .wmf/.emf Word embedding fallback), bringing online clipart support in line with the Windows desktop app.",
-    "Expanded Legacy Image Support & Color Normalization: Detects and converts additional legacy formats (WEBP, ICO, CUR, PSD, PCX, TGA, WPG, EPS, PICT, SVG) and automatically normalizes CMYK JPEGs and multi-frame/1-bit TIFFs so Word displays colors accurately.",
-    "Faster Offline .CMP Decoding & Persistent DLL Folder: Uses a single reusable batch decoder worker with automatic per-document image caching instead of launching a new helper process for every picture, auto-scans Windows Registry/install folders, and remembers the folder chosen in 'Locate Davka DLLs...' across restarts.",
-    "Optional Private Remote .CMP Helper for Web Deployments: Supports forwarding legacy LEADTOOLS .CMP graphics from Cloud Run to a private, Bearer-authenticated Windows decode worker (DAVKA_CMP_SERVICE_URL) when configured.",
-    "Web & Parser Security Hardening: Adds Content-Security-Policy and Permissions-Policy headers, archive recursion/count bounds against malformed uploads, Pillow pixel-bomb limits, non-root Docker execution, and sanitized development tools."
+    "Guttman Adii & Unbundled Font Fallback Embedding: Recognizes Guttman Adii, DBS-Adii, Adii-Light, and other unbundled Guttman fonts cleanly; preserves the original font name for PCs that have it installed while registering a matching bundled Hebrew fallback (such as Guttman Kav) with embedded .odttf font data so Word renders cleanly everywhere.",
+    "Full Online .WMF & .EMF Picture Conversion: Renders embedded Windows Metafiles (.WMF and .EMF) directly into crisp PNG images online (with native .wmf/.emf fallback embedding) plus expanded legacy formats (WEBP, ICO, CUR, PSD, PCX, TGA, WPG, EPS, PICT, SVG) and CMYK/multi-page TIFF normalization.",
+    "Faster Offline .CMP Decoding & Persistent DLL Folder: Uses a reusable batch decoder worker with per-document image caching, scans the Windows Registry automatically for DavkaWriter install paths, and remembers custom DLL folders across restarts.",
+    "Clickable Links, Facing Even/Odd Headers & Collision-Free Batch Conversion: Converts web/mailto links into live Word hyperlinks, exports facing even-page headers/footers, keeps footnote numbering aligned, avoids overwriting duplicate filenames in batch exports, and runs queue inspection without freezing the UI.",
+    "Web & Parser Security Hardening: Adds Content-Security-Policy and Permissions-Policy headers, archive recursion/count bounds, Pillow decompression limits, and automatic closing of running app windows during setup upgrades."
   ]
 }
