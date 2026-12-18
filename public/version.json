@@ -3,18 +3,18 @@
   "appNameHebrew": "ממיר דוקא לוורד",
   "tagline": "Native DavkaWriter (.dwd / .dbk) to Microsoft Word (.docx) Converter",
   "taglineHebrew": "ממיר מסמכי דוקא למסמכי מיקרוסופט וורד בעברית מלאה",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "installerFilename": "DavkaConverterSetup.exe",
-  "installerDownloadUrl": "https://github.com/aharonhakohen/davka-converter-releases/releases/download/v1.3.1/DavkaConverterSetup.exe",
-  "installerSha256": "4c6407be7c40dbfc53e4135fbdd131daf7fe70d363e5e1cedc0b969b3cbf4544",
-  "releaseDate": "2026-12-17",
-  "releaseTitle": "v1.3.1 — Clickable Web Links, Even-Page Headers/Footers, Extra Floating Layers, Non-Blocking GUI & Full Bilingual RTL Web Hub",
-  "description": "Davka Converter v1.3.1 improves conversion fidelity across both the Windows desktop app and the Torah Document Tools online hub. Clickable URLs and mailto links in DavkaWriter files become live hyperlinks in Word, facing even-page headers and footers are preserved alongside odd pages, extra document floating layers are exported reliably, footnotes stay properly numbered even with empty spacer footnotes, English WordArt keeps left-to-right text order, batch exports to a custom folder no longer overwrite files sharing the same name, the Windows queue inspects files smoothly in the background without freezing, and the online hub adds full Hebrew RTL layout and seamless dark/light/language syncing with Ohr HaKsav.",
+  "installerDownloadUrl": "https://github.com/aharonhakohen/davka-converter-releases/releases/download/v1.3.2/DavkaConverterSetup.exe",
+  "installerSha256": "1d57ef322ecad83ab82cbdef6cb73321912bc02b44d20ca4f7c9adda39a4b5d7",
+  "releaseDate": "2026-12-18",
+  "releaseTitle": "v1.3.2 — Online WMF/EMF & Legacy Clipart Rendering, Faster Batch .CMP Decoding, Persistent DLL Path & Security Hardening",
+  "description": "Davka Converter v1.3.2 brings full Windows Metafile (.WMF and .EMF) clipart conversion to the online web converter, adds support for additional legacy image formats (WEBP, ICO, PSD, PCX, TGA, WPG, EPS, PICT, SVG) and CMYK/multi-page image normalization across both web and desktop, makes Windows .CMP decoding much faster with a reusable batch worker, remembers your selected DavkaWriter DLL folder between restarts, adds optional private remote .CMP decoding support for Cloud Run, and hardens web and parser security against untrusted uploads.",
   "features": [
-    "Clickable Hyperlinks & Facing Even-Page Headers/Footers: DavkaWriter web links (http/https/mailto) become real clickable Word hyperlinks, facing even-page headers/footers export alongside odd pages, and accidental footnote markers inside headers/footers export safely without invalid Word XML.",
-    "Accurate Extra Floating Layers, WordArt & Footnote Alignment: Objects stored in extended document layers are automatically included in Word output, English/Latin WordArt text keeps proper left-to-right punctuation and spacing, and empty middle footnotes no longer shift subsequent footnote numbers out of order.",
-    "Collision-Free Windows Batch Conversion & Smooth Preview: Selecting multiple folders or same-named files into one output folder now preserves folder structure or automatically renames duplicates instead of overwriting them, file inspection runs asynchronously so large queues stay responsive, and table rows appear cleanly with Hebrew right-to-left preview alignment.",
-    "Bilingual RTL Torah Document Tools Hub & Cross-App Sync: Switching to Hebrew on the website now flips layout direction right-to-left, syncs language and light/dark theme cleanly with Ohr HaKsav Online, lets you add more files to an active batch, and displays clear version badges and offline download buttons for both apps.",
-    "Stronger Server Reliability & Safer Windows Upgrades: Adds automatic upload batch limits, download cache memory bounds, background conversion worker throttling, security headers, and automatic closing of running DavkaConverter windows during setup upgrades."
+    "Full Online .WMF & .EMF Picture Conversion: The online converter now renders embedded Windows Metafiles (.WMF and .EMF) directly into crisp PNG images (with a native .wmf/.emf Word embedding fallback), bringing online clipart support in line with the Windows desktop app.",
+    "Expanded Legacy Image Support & Color Normalization: Detects and converts additional legacy formats (WEBP, ICO, CUR, PSD, PCX, TGA, WPG, EPS, PICT, SVG) and automatically normalizes CMYK JPEGs and multi-frame/1-bit TIFFs so Word displays colors accurately.",
+    "Faster Offline .CMP Decoding & Persistent DLL Folder: Uses a single reusable batch decoder worker with automatic per-document image caching instead of launching a new helper process for every picture, auto-scans Windows Registry/install folders, and remembers the folder chosen in 'Locate Davka DLLs...' across restarts.",
+    "Optional Private Remote .CMP Helper for Web Deployments: Supports forwarding legacy LEADTOOLS .CMP graphics from Cloud Run to a private, Bearer-authenticated Windows decode worker (DAVKA_CMP_SERVICE_URL) when configured.",
+    "Web & Parser Security Hardening: Adds Content-Security-Policy and Permissions-Policy headers, archive recursion/count bounds against malformed uploads, Pillow pixel-bomb limits, non-root Docker execution, and sanitized development tools."
   ]
 }
