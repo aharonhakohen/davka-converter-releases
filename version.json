@@ -1,20 +1,20 @@
 {
-  "appName": "Davka Converter",
-  "appNameHebrew": "ממיר דוקא לוורד",
-  "tagline": "Native DavkaWriter (.dwd / .dbk) to Microsoft Word (.docx) Converter",
-  "taglineHebrew": "ממיר מסמכי דוקא למסמכי מיקרוסופט וורד בעברית מלאה",
-  "version": "1.3.3",
-  "installerFilename": "DavkaConverterSetup.exe",
-  "installerDownloadUrl": "https://github.com/aharonhakohen/davka-converter-releases/releases/download/v1.3.3/DavkaConverterSetup.exe",
-  "installerSha256": "1280d74c4bbc38934d19f5feb36a3fc3c423e4810468f6f7fe6db336287b82b4",
-  "releaseDate": "2026-12-18",
-  "releaseTitle": "v1.3.3 — Guttman Adii Fallback Font Embedding, Online WMF/EMF Clipart, Faster .CMP Decoding & Security Hardening",
-  "description": "Davka Converter v1.3.3 adds reliable fallback font embedding for Guttman Adii and other unbundled Guttman Hebrew fonts (preserving the original font name while pairing an embedded visual equivalent in Word so documents still look crisp on computers that lack legacy fonts), building on v1.3.2's online .WMF/.EMF clipart rendering, expanded image format support, faster batch Windows .CMP decoding with persistent DLL folder memory, and parser/web security hardening.",
-  "features": [
-    "Guttman Adii & Unbundled Font Fallback Embedding: Recognizes Guttman Adii, DBS-Adii, Adii-Light, and other unbundled Guttman fonts cleanly; preserves the original font name for PCs that have it installed while registering a matching bundled Hebrew fallback (such as Guttman Kav) with embedded .odttf font data so Word renders cleanly everywhere.",
-    "Full Online .WMF & .EMF Picture Conversion: Renders embedded Windows Metafiles (.WMF and .EMF) directly into crisp PNG images online (with native .wmf/.emf fallback embedding) plus expanded legacy formats (WEBP, ICO, CUR, PSD, PCX, TGA, WPG, EPS, PICT, SVG) and CMYK/multi-page TIFF normalization.",
-    "Faster Offline .CMP Decoding & Persistent DLL Folder: Uses a reusable batch decoder worker with per-document image caching, scans the Windows Registry automatically for DavkaWriter install paths, and remembers custom DLL folders across restarts.",
-    "Clickable Links, Facing Even/Odd Headers & Collision-Free Batch Conversion: Converts web/mailto links into live Word hyperlinks, exports facing even-page headers/footers, keeps footnote numbering aligned, avoids overwriting duplicate filenames in batch exports, and runs queue inspection without freezing the UI.",
-    "Web & Parser Security Hardening: Adds Content-Security-Policy and Permissions-Policy headers, archive recursion/count bounds, Pillow decompression limits, and automatic closing of running app windows during setup upgrades."
-  ]
+    "appName":  "Davka Converter",
+    "appNameHebrew":  "ממיר דוקא לוורד",
+    "tagline":  "Native DavkaWriter (.dwd / .dbk) to Microsoft Word (.docx) Converter",
+    "taglineHebrew":  "ממיר מסמכי דוקא למסמכי מיקרוסופט וורד בעברית מלאה",
+    "version":  "1.3.7",
+    "installerFilename":  "DavkaConverterSetup.exe",
+    "installerDownloadUrl":  "https://github.com/aharonhakohen/davka-converter-releases/releases/download/v1.3.7/DavkaConverterSetup.exe",
+    "installerSha256":  "b346071ea21485b418ea7e059a064a1e0159dd9249cf2d1bb7e9617539b4aa07",
+    "releaseDate":  "2026-12-29",
+    "releaseTitle":  "v1.3.7 — Fixes Mirrored Hebrew Tables, Row Heights, Textbox Spacing, Paragraph Borders \u0026 Shading, Tab Underlines \u0026 Page Anchoring",
+    "description":  "Davka Converter v1.3.7 fixes a major layout issue where tables styled with DavkaWriter\u0027s AutoFormat presets were reversed left-to-right when opened in Microsoft Word (making columns appear on the wrong side of the page). It also restores table row heights for charts and signature boxes, removes phantom empty rows and duplicate outer borders around tables inside floating textboxes, fixes paragraph shading and double/thick borders, stops blank tab spaces from being underlined, improves page placement for floating shapes and headers, and brings faster online progress tracking with 15-minute large-file support.",
+    "features":  [
+                     "Fixes Mirrored Tables in Word (Columns Stay on the Right Side): Stops DavkaWriter\u0027s Table AutoFormat style ID from being mistaken for a reversed right-to-left table flag, keeping every column in the exact left-to-right position it had in DavkaWriter and preserving repeating header rows across pages.",
+                     "Preserves Table Row Heights Without Clipping Text: Honors DavkaWriter\u0027s fixed row heights using Word\u0027s \u0027at least\u0027 height rule so tall signature rows and charts keep their intended height while larger Hebrew fonts never get cut off.",
+                     "Cleaner Floating Textboxes \u0026 Tables: Removes empty extra rows appended past a table\u0027s real row count, eliminates double outer borders and extra padding when a floating textbox wraps a bordered table, and prevents tables inside boxes from overflowing.",
+                     "Accurate Paragraph Borders, Shading \u0026 Header Spacing: Fixes swapped shading and border colors, renders grayscale tints as well as single, thick, and double paragraph borders with proper padding, and respects small header/footer margins.",
+                     "No More Stray Underlines on Tab Gaps \u0026 Smarter Page Anchoring: Stops underlined runs from drawing lines across tab spaces, anchors floating boxes and images cleanly to their matching vertical page position, and improves online conversion ETA, progress ticks, and 15-minute timeout handling for large files."
+                 ]
 }
